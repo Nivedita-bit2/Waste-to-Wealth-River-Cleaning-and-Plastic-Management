@@ -11,13 +11,9 @@ Plastic waste in rivers and other water bodies can harm ecosystems, obstruct wat
 
 Together, the modules illustrate a collection-to-management approach under the theme **Waste to Wealth**.
 
-## Model photographs
+## Prototype photographs
 
-### River cleaning boat
-![River cleaning boat prototype](photos/river-cleaning-boat.jpg)
-
-### Plastic waste management model
-![Plastic waste management model](photos/plastic-waste-management-model.jpg)
+The prototype photographs are available in the conversation materials and will be added to the `photos/` folder once the image files are uploaded. See the module descriptions below for the model features documented from those photographs.
 
 ## Main components represented in the models
 
